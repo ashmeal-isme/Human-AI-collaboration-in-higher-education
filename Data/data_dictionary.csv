@@ -1,0 +1,59 @@
+column_index,question_text
+0,ResponseID
+1,"Consent: I am an Addis Ababa University undergraduate student, I am 18 or older, and I agree to take part in this survey."
+2,What is your year of study?
+3,Which college / field do you study in?
+4,What is your gender?
+5,How would you describe your overall academic performance so far?
+6,"Have you ever used a generative AI tool (e.g., ChatGPT, Gemini, Claude, Copilot, DeepSeek) for academic work?"
+7,Which generative AI tools do you use for academic work? (Select all that apply)
+8,How long have you been using generative AI for your studies?
+9,"On average, how often do you use generative AI for academic work?"
+10,How do you usually access these tools?
+11,What is the biggest challenge in using AI for your studies?
+12,How often do you use AI for each of the following? [Explain concepts I do not understand]
+13,How often do you use AI for each of the following? [Summarize readings or lecture notes]
+14,How often do you use AI for each of the following? [Brainstorm ideas or plan an outline]
+15,"How often do you use AI for each of the following? [Check or improve my own writing (grammar, clarity)]"
+16,How often do you use AI for each of the following? [Practice with quiz or exam-style questions]
+17,How often do you use AI for each of the following? [Debug or explain code / solve problems step by step]
+18,How often do you use AI for each of the following? [Translate text or understand English better]
+19,How often do you use AI for each of the following? [Generate answers to assignment questions]
+20,How often do you use AI for each of the following? [Write all or most of an assignment for me]
+21,How often do you use AI for each of the following? [Complete take-home tests or quizzes]
+22,Which best describes how you usually work on an assignment with AI?
+23,"How often do you check AI answers against lecture notes, textbooks, or other sources?"
+24,How much do you agree with these statements about your habits? [I try to solve a problem on my own before asking AI]
+25,How much do you agree with these statements about your habits? [I ask AI follow-up questions until I fully understand]
+26,"How much do you agree with these statements about your habits? [I can explain, in my own words, the work I submit with AI help]"
+27,How much do you agree with these statements about your habits? [I often use AI because I am short on time]
+28,How much do you agree with each statement? [AI helps me understand course material better]
+29,How much do you agree with each statement? [AI helps me save time on academic tasks]
+30,How much do you agree with each statement? [AI has improved my grades or assignment quality]
+31,How much do you agree with each statement? [AI has improved my confidence in my studies]
+32,How much do you agree with each statement? [Using AI has reduced my effort to think through problems myself]
+33,How much do you agree with each statement? [I feel I depend too much on AI for my coursework]
+34,How much do you agree with each statement? [I would struggle to complete assignments without AI]
+35,How much do you agree with each statement? [AI has weakened my critical thinking or writing skills]
+36,How much do you agree with each statement? [I remember less when AI does the work for me]
+37,"Overall, what effect do you think AI has had on your learning?"
+38,"Does your university, college, or department have a clear written policy on AI use?"
+39,Have your instructors told you what AI use is allowed in their courses?
+40,How well do you understand what counts as academic dishonesty when using AI?
+41,"In your opinion, is each of these acceptable? [Using AI to explain a concept]"
+42,"In your opinion, is each of these acceptable? [Using AI to correct grammar in my own writing]"
+43,"In your opinion, is each of these acceptable? [Using AI to generate ideas or an outline]"
+44,"In your opinion, is each of these acceptable? [Submitting AI-written text with my edits and no disclosure]"
+45,"In your opinion, is each of these acceptable? [Submitting AI-written text with no changes]"
+46,"In your opinion, is each of these acceptable? [Using AI during an exam or closed-book test]"
+47,Have you ever submitted work that was mostly produced by AI without telling the instructor?
+48,How much do you agree with these statements? [Using AI to complete assignments is a form of cheating]
+49,"How much do you agree with these statements? [AI use is widespread among my classmates, so it feels normal]"
+50,How much do you agree with these statements? [Students should disclose when they use AI]
+51,How much do you agree with these statements? [Universities should allow responsible AI use with clear rules]
+52,"How much do you agree with these statements? [Assessments should change (e.g., oral exams, in-class work) because of AI]"
+53,How much do you agree with these statements? [AI detection tools are a fair way to catch misuse]
+54,What is the biggest benefit you get from using AI in your studies?
+55,"What worries you most about AI in your studies, if anything?"
+56,What rules or support would you like your university to provide about AI use?
+57,Would you be willing to take part in a short follow-up interview (about 20 to 30 minutes)?
