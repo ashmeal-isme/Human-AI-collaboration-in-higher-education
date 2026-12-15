@@ -1,0 +1,91 @@
+## year  (What is your year of study?)
+What is your year of study?
+Year 3    22
+
+## field  (Which college / field do you study in?)
+Which college / field do you study in?
+Natural and Computational Sciences                                      20
+Technology / Engineering (incl. Addis Ababa Institute of Technology)     2
+
+## gender  (What is your gender?)
+What is your gender?
+Male      16
+Female     6
+
+## performance  (How would you describe your overall academic performance so far?)
+How would you describe your overall academic performance so far?
+Average    12
+Good       10
+
+## tools  (Which generative AI tools do you use for academic work? (Select all that apply))
+Which generative AI tools do you use for academic work? (Select all that apply)
+ChatGPT                              22
+Google Gemini                        19
+Claude                               16
+DeepSeek                              4
+Microsoft Copilot                     3
+Grammarly / AI writing assistants     1
+
+## duration  (How long have you been using generative AI for your studies?)
+How long have you been using generative AI for your studies?
+More than 1 year    22
+
+## frequency  (On average, how often do you use generative AI for academic work?)
+On average, how often do you use generative AI for academic work?
+Daily                              8
+Several times a week               8
+Rarely (a few times a semester)    3
+Weekly                             3
+
+## access  (How do you usually access these tools?)
+How do you usually access these tools?
+Free versions only    21
+Both free and paid     1
+
+## challenge  (What is the biggest challenge in using AI for your studies?)
+What is the biggest challenge in using AI for your studies?
+Cost of paid tools                   10
+Not knowing how to use it well        3
+Fear of being accused of cheating     3
+Internet access / data cost           3
+Inaccurate or made-up answers         2
+Unclear university rules              1
+
+## workflow  (Which best describes how you usually work on an assignment with AI?)
+Which best describes how you usually work on an assignment with AI?
+I ask AI for a draft or answer, then edit it in my own words      8
+I copy the AI answer with little or no change                     6
+I use AI to understand the topic, then write it myself            4
+I try it myself first, then use AI to check or improve my work    4
+
+## policy  (Does your university, college, or department have a clear written policy on AI use?)
+Does your university, college, or department have a clear written policy on AI use?
+I am not sure    16
+No                4
+Yes               2
+
+## instructor_guidance  (Have your instructors told you what AI use is allowed in their courses?)
+Have your instructors told you what AI use is allowed in their courses?
+Yes, in some courses    13
+No, never                9
+
+## understanding_dishonesty  (How well do you understand what counts as academic dishonesty when using AI?)
+How well do you understand what counts as academic dishonesty when using AI?
+Fairly well      17
+Not very well     4
+Very well         1
+
+## undisclosed_ai_submission  (Have you ever submitted work that was mostly produced by AI without telling the instructor?)
+Have you ever submitted work that was mostly produced by AI without telling the instructor?
+Several times        10
+Once or twice         8
+Prefer not to say     2
+Often                 2
+
+## overall_effect  (Overall, what effect do you think AI has had on your learning?)
+Overall, what effect do you think AI has had on your learning?
+Somewhat positive    14
+Somewhat negative     5
+No effect             2
+Very positive         1
+

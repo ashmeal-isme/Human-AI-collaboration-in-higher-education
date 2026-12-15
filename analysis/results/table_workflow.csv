@@ -1,0 +1,7 @@
+,augmenting,augmenting,automating,automating,concerns,concerns,overall_effect,overall_effect,verification,verification
+,count,mean,count,mean,count,mean,count,mean,count,mean
+workflow,,,,,,,,,,
+"I ask AI for a draft or answer, then edit it in my own words",8,3.61,8,3.79,8,3.68,8,3.62,8,3.62
+I copy the AI answer with little or no change,6,3.07,6,4.0,6,4.17,6,2.67,6,2.5
+"I try it myself first, then use AI to check or improve my work",4,3.89,4,2.92,4,2.5,4,4.0,4,3.25
+"I use AI to understand the topic, then write it myself",4,3.5,4,2.58,4,3.0,4,4.0,4,2.0
